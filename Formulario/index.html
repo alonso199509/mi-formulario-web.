@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport " content="width=device-width, initial-scale=1.0">
+
+        <title> Registro de usuario</title>
+        <link rel="stylesheet" href="css/estilos.css">
+    </head>
+    <body>
+        <!--Aqui ira nuestro formulario-->
+    </body>
+    <div class="contenedor-formulario">
+        <h1>Registro de la persona usuaria</h1>
+
+    <form action="#" method="post">
+         <!--Campo de nombre-->
+    
+    <div>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+    </div>
+
+       <!--Campo Apellido -->
+    <div>
+        <label for="apellido" >Apellido:</label>
+        <input type="text" id="apellido" name="apellido" required>
+    </div>
+       <!--Campo correo electronico -->
+    <div>
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required>
+    </div>
+
+      <!--Campo contraseña-->
+    <div>
+        <label for="contraseña">Contraseña:</label>
+        <input type="password" id="contraseña" name="contraseña" required>
+    </div>
+
+        <!--Área de descripción-->
+    <div>
+        <label for="descripcion">Breve descripción sobre ti:</label>
+        <textarea id="descripcion" name="descripcion" rows="4" cols="50"></textarea>
+    </div>
+
+        <!--Intereses -->
+    <div class="opcion intteres">
+        <input type="checkbox" id="deporte" name="intereses" value="deporte">
+        <label for="deporte">Deporte</label>
+
+        <input type="checkbox" id="tecnologia" name="intereses" value="tecnologia">
+        <label for="tecnologia">Tecnologia</label>
+
+        <input type="checkbox" id="arte" name="intereses" value="arte">
+        <label for="arte">Arte</label>
+    </div>
+<div>
+    <!--Boton de envio-->
+        <button type="submit" class="boton-enviar">Registrarse</button>
+        </form>
+    </div>
+ </body>
+</html>
